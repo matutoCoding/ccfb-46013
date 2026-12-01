@@ -16,3 +16,15 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Build output
+dist/
+
+# Generated verification bundles / scratch
+scripts/.*.mjs
+scripts/.shader.wgsl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+

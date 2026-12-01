@@ -1,0 +1,24 @@
+{
+  "name": "telescope-optics-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based reflecting telescope optical design & image quality analysis (TypeScript + WebGPU/WGSL + IndexedDB)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "esbuild scripts/verify.ts --bundle --platform=node --format=esm --target=node22 --outfile=scripts/.verify.mjs && node scripts/.verify.mjs",
+    "tune": "esbuild scripts/tune.ts --bundle --platform=node --format=esm --target=node22 --outfile=scripts/.tune.mjs && node scripts/.tune.mjs",
+    "wgsl:check": "esbuild scripts/wgsl-parse.ts --bundle --platform=node --format=esm --target=node22 --outfile=scripts/.wgsl-parse.mjs && node scripts/.wgsl-parse.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.60",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "wgsl_reflect": "^1.6.0"
+  }
+}
